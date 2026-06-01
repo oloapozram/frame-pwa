@@ -1,0 +1,4 @@
+-- Replace YOUR_USER_ID with the auth.uid() from Supabase dashboard after first login.
+-- Or call from app via an authenticated insert: see scripts/seed-program.mjs (created by dev #1).
+-- This file is a documented stub -- no SQL to run directly.
+-- Use: node scripts/seed-program.mjs (after wiring .env.local + first login)
